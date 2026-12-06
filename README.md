@@ -1,20 +1,26 @@
 # Mujashay Developer
 
-Android, Flutter, Kotlin, and Modern Web UI Developer based in Pakistan.
+**Android (Kotlin & Jetpack Compose) · Flutter · Modern Web Developer** based in Pakistan 🇵🇰
+
+---
 
 ## About Me
 
-- Building offline-first native Android apps in Kotlin and Jetpack Compose, alongside cross-platform apps in Flutter.
-- Developing interactive Chemical Engineering & Operator Training Simulators (OTS) for ACET students.
-- Shipping responsive web interfaces with HTML5, CSS3, Vanilla JavaScript, and HTML5 Canvas animations.
+- Building offline-first native Android apps in **Kotlin** and **Jetpack Compose**, alongside cross-platform apps in **Flutter**.
+- Developing interactive **Chemical Engineering & Operator Training Simulators (OTS)** for ACET students.
+- Shipping fast, SEO-ready web interfaces with **HTML5, CSS3, Vanilla JavaScript**, and automated **GitHub Actions** CI/CD pipelines.
 - Open to Android, Flutter, and front-end engineering collaborations.
 
-## Featured Live Projects
+---
 
-| Project | Stack | Description | Live Demo |
-| :--- | :--- | :--- | :--- |
-| [Refinery Simulation](https://github.com/digitalai670-debug/refinery-simulation) | Flutter, Dart | Offline Flutter Android simulator for ACET chemical engineering students (crude oil preheating & heat exchanger E-101) | [View Live](https://digitalai670-debug.github.io/refinery-simulation/) |
-| [Oil Refinery OTS](https://github.com/digitalai670-debug/Oil-refinery-) | Kotlin, Jetpack Compose | Offline Android Operator Training Simulator (OTS) APK for process simulation | [View Live](https://digitalai670-debug.github.io/Oil-refinery-/) |
+## Featured Live Projects & Direct APK Downloads
+
+| Project | Stack | Description | Website | Direct APK |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Oil Refinery OTS](https://github.com/digitalai670-debug/Oil-refinery-)** | Kotlin, Jetpack Compose | Offline Android DCS Operator Training Simulator for heat exchanger `E-101` startup | [View Live](https://digitalai670-debug.github.io/Oil-refinery-/) | [Download APK](https://github.com/digitalai670-debug/Oil-refinery-/releases/latest/download/Refinery-OTS-v1.0.apk) |
+| **[Refinery Simulation](https://github.com/digitalai670-debug/refinery-simulation)** | Flutter, Dart | Offline Flutter virtual internship simulator for crude oil preheating (`30°C → 120°C`) | [View Live](https://digitalai670-debug.github.io/refinery-simulation/) | [Download APK](https://github.com/digitalai670-debug/refinery-simulation/releases/latest/download/Refinery-Simulation-v1.0.apk) |
+
+---
 
 ## Tech Stack
 
@@ -25,8 +31,10 @@ Android, Flutter, Kotlin, and Modern Web UI Developer based in Pakistan.
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+---
 
 ## GitHub Stats
 
